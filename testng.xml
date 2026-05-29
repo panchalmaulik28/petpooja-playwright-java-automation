@@ -4,7 +4,8 @@
   <test thread-count="5" name="Test">
     <classes>
       <class name="factory.PlaywrightFactory"/>
-      <class name=".HomeTest"/>
+      <class name="tests.AddToCartTest"/>
+      <class name="tests.HomeTest"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
